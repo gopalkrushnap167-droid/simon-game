@@ -1,0 +1,58 @@
+body {
+    display : flex;
+    flex-direction : column;
+    justify-content :center;
+    align-items :center;
+}
+
+h3 {
+    height : 20px;
+    width : 180px;
+    text-align :center;
+    font-weight : bolder;
+}
+
+h4 {
+    height : 60px;
+    width : 180px;
+    text-align :center;
+    font-weight : 800;
+}
+
+.contain {
+    height : 300px;
+    width : 300px;
+    display : grid;
+    grid-template-rows : 1fr 1fr;
+    grid-template-columns : 1fr 1fr;
+    grid-gap : 10px;
+}
+
+button {
+    border : 7px solid black;
+    border-radius : 30px;
+}
+
+.G {
+    background-color :aquamarine;
+}
+
+.B {
+    background-color :rgb(127, 165, 255);
+}
+
+.R {
+    background-color :rgb(255, 127, 127);
+}
+
+.Y {
+    background-color :rgb(255, 246, 127);
+}
+
+.flash {
+    background-color :azure;
+}
+
+.click {
+    background-color :rgb(84, 83, 83)
+}
