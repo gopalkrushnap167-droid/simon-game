@@ -56,3 +56,9 @@ button {
 .click {
     background-color :rgb(84, 83, 83)
 }
+
+button {
+    touch-action: manipulation;               /* Stops double-tap zoom */
+    user-select: none;                        /* Stops accidental text selection */
+    -webkit-tap-highlight-color: transparent; /* Removes default mobile tap flash */
+}
